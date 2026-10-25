@@ -9,8 +9,6 @@
 <p align="center">
  </a>
 </p>
-
-<img align="left" src="https://api.mineatar.io/face/4bbc0cff-d5a8-4db1-a32a-524752dc1188?scale=12" alt="200" width="250" />
 <hr>
 
 ```
